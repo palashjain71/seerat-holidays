@@ -1,0 +1,14 @@
+{
+  "event": "article.published",
+  "article": {
+    "title": "Test article: Shimla or Manali, which suits you?",
+    "slug": "test-shimla-or-manali",
+    "description": "Sample payload used to test the publishing pipeline. Safe to delete.",
+    "author": "Seerat Holidays",
+    "published_at": "2026-11-30T10:00:00+05:30",
+    "content_markdown": "This is a **sample** article sent in Markdown.\n\n## What to compare\n\n- How many days you have\n- Snow or sunshine\n- Road time from Delhi\n\n## Next steps\n\n1. Fix your dates\n2. Pick the one with the shorter drive\n\n> Tip: carry a warm layer, even in May.",
+    "faq": [
+      { "question": "Is this a test?", "answer": "Yes. Delete it with DELETE /api/publish/test-shimla-or-manali." }
+    ]
+  }
+}

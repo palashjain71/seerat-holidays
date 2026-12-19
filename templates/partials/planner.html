@@ -1,0 +1,26 @@
+    <section class="section section-ink" id="plan">
+      <div class="container plan-grid">
+        <div class="plan-copy">
+          <h2 class="heading-2">Tell us the trip you have in mind</h2>
+          <p class="title-2 on-ink-muted">Fill in what you know. It opens WhatsApp with your details written out, so you can check them and press send.</p>
+          <ul class="contact-list body-3">
+            <li><i class="ph ph-map-pin" aria-hidden="true"></i><span>Flat No 1, JG III, Shop No 1 A, Vikaspuri, Delhi 110018</span></li>
+            <li><i class="ph ph-phone" aria-hidden="true"></i><a href="tel:+918700799360">+91 87007 99360</a></li>
+            <li><i class="ph ph-envelope-simple" aria-hidden="true"></i><a href="mailto:seeratholidays@gmail.com">seeratholidays@gmail.com</a></li>
+          </ul>
+        </div>
+        <form class="plan-form" id="plan-form" novalidate>
+          <div class="field"><label class="title-4" for="f-to">Where to</label>
+            <select id="f-to" name="to" required><option value="">Choose a destination</option><option>Not decided yet</option>{{DEST_OPTIONS}}<option>Somewhere else</option></select><p class="error caption-5" hidden>Choose a destination, or pick "Not decided yet".</p></div>
+          <div class="field"><label class="title-4" for="f-when">Travel month</label>
+            <select id="f-when" name="when" required><option value="">Choose a month</option></select><p class="error caption-5" hidden>Choose a month. A rough guess is fine.</p></div>
+          <div class="field"><label class="title-4" for="f-people">Travellers</label>
+            <input id="f-people" name="people" type="number" inputmode="numeric" min="1" max="500" value="2" required><p class="error caption-5" hidden>Enter how many people are travelling.</p></div>
+          <div class="field"><label class="title-4" for="f-from">Starting from</label>
+            <input id="f-from" name="from" type="text" autocomplete="address-level2" placeholder="Your city" required><p class="error caption-5" hidden>Enter the city you start from.</p></div>
+          <div class="field field-wide"><label class="title-4" for="f-note">Anything else <span class="muted">(optional)</span></label>
+            <textarea id="f-note" name="note" rows="2" maxlength="400" placeholder="Budget, hotel type, children, food needs"></textarea></div>
+          <button class="btn btn-primary button-md field-wide" type="submit"><i class="ph ph-whatsapp-logo" aria-hidden="true"></i> Send on WhatsApp</button>
+        </form>
+      </div>
+    </section>

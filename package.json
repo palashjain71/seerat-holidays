@@ -1,0 +1,13 @@
+{
+  "name": "seerat-holidays-website",
+  "private": true,
+  "type": "module",
+  "description": "Seerat Holidays website. Static build for Cloudflare Pages with an article webhook.",
+  "scripts": {
+    "build": "node scripts/build.mjs",
+    "dev": "node scripts/build.mjs && node scripts/dev-server.cjs"
+  },
+  "engines": {
+    "node": ">=18"
+  }
+}

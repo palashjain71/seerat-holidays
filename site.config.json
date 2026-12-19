@@ -1,0 +1,33 @@
+{
+  "siteUrl": "https://seeratholidays.com",
+  "name": "Seerat Holidays",
+  "summary": "Travel agency based in Delhi, India, arranging customised domestic and international holiday packages, flights, hotels, cruises, car rental and group or corporate trips.",
+  "address": "Flat No 1, JG III, Shop No 1 A, Vikaspuri, Delhi 110018, India",
+  "postal": { "street": "Flat No 1, JG III, Shop No 1 A, Vikaspuri", "city": "Delhi", "region": "Delhi", "code": "110018" },
+  "geo": { "lat": 28.6467823, "lng": 77.0795387 },
+  "phone": "+91 87007 99360",
+  "whatsapp": "+91 87007 99360",
+  "email": "seeratholidays@gmail.com",
+  "rating": { "value": "5.0", "count": "25", "source": "Google" },
+  "facts": [
+    "Plans are customised to dates, travellers and budget",
+    "Contact person named in customer reviews: Shamsher",
+    "Prices are quoted per trip, because fares and hotel rates change with dates"
+  ],
+  "offerHeading": "Services",
+  "categories": [
+    "Domestic and international tour packages",
+    "Flight, train and bus tickets",
+    "Hotel and resort booking",
+    "Cruises",
+    "Car rental and airport transfers",
+    "Corporate travel, MICE and event management"
+  ],
+  "profiles": { "Instagram": "https://www.instagram.com/seeratholidays/" },
+  "pages": [
+    { "name": "Home", "path": "/", "about": "destinations, services, reviews, trip planner and FAQ" },
+    { "name": "Tours", "path": "/tours/", "about": "India and international destinations with best months and days needed" },
+    { "name": "About", "path": "/about", "about": "who we are and how we plan trips" },
+    { "name": "Articles", "path": "/articles/", "about": "travel guides" }
+  ]
+}

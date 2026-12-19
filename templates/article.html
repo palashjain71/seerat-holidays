@@ -1,0 +1,41 @@
+<!doctype html>
+<html lang="{{LANG}}">
+<head>
+<!-- include:head -->
+  <title>{{TITLE}} | Seerat Holidays</title>
+  <meta name="description" content="{{DESCRIPTION}}">
+  <link rel="canonical" href="{{CANONICAL}}">
+  <meta property="og:title" content="{{TITLE}}">
+  <meta property="og:description" content="{{DESCRIPTION}}">
+  <meta property="og:type" content="article">
+  <meta property="og:url" content="{{CANONICAL}}">
+  <meta property="og:image" content="{{OG_IMAGE}}">
+  <meta property="article:published_time" content="{{DATE_ISO}}">
+  <meta property="article:modified_time" content="{{MODIFIED_ISO}}">
+  <script type="application/ld+json">{{JSONLD}}</script>
+</head>
+<body>
+<!-- include:header -->
+  <main id="main" class="page-top">
+    <article class="container article">
+      <nav class="breadcrumb caption-5" aria-label="Breadcrumb"><a href="/">Home</a><i class="ph ph-caret-right" aria-hidden="true"></i><a href="/articles/">Guides</a></nav>
+      <header class="article-head">
+        <h1 class="heading-2">{{TITLE}}</h1>
+        <p class="title-2 muted">{{DESCRIPTION}}</p>
+        <p class="caption-5 muted article-meta"><span>{{AUTHOR}}</span><span aria-hidden="true">·</span><time datetime="{{DATE_ISO}}">{{DATE_HUMAN}}</time>{{UPDATED_BLOCK}}<span aria-hidden="true">·</span><span>{{READ_MINUTES}} min read</span></p>
+      </header>
+      {{COVER_BLOCK}}
+      <div class="prose">
+{{CONTENT}}
+      </div>
+      {{FAQ_BLOCK}}
+      <aside class="tip" aria-label="Plan a trip">
+        <h2 class="heading-5">Want this planned for you?</h2>
+        <p class="body-3">Send us your month, travellers and city. We reply with a plan and a price.</p>
+        <a class="btn btn-primary button-md" data-wa="Hi Seerat Holidays, I read your guide and want to plan a trip." href="https://wa.me/918700799360"><i class="ph ph-whatsapp-logo" aria-hidden="true"></i> Get a trip quote</a>
+      </aside>
+    </article>
+  </main>
+<!-- include:footer -->
+</body>
+</html>
