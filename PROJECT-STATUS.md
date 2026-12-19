@@ -5,8 +5,11 @@ _Last updated: 19 December 2026_
 ## Resume here
 - Built locally 19 Dec 2026: home, about, privacy, 404, `/tours/` and 16 destination pages, article templates, webhook. 22 pages, SEO audit 0 errors.
   Checked at 1280px and 390px, trip form tested, webhook tested on a throwaway copy (verify, 401, AEOGEOEngine payload to `/guides/<slug>`).
-- **Not on GitHub or Cloudflare yet.** The old Wix site is still live at www.seeratholidays.com.
-- Next: owner answers the questions below → GitHub repo → Cloudflare Pages project → pages.dev check → domain move.
+- GitHub: private repo `palashjain71/seerat-holidays`, branch **`master`** (not main). Cloudflare: Seerat's own account (seeratholidays@gmail.com, id 06e1301eb8d4a4d89125cd8e2f50c3e0); Pages project `seerat-holidays`, test link **https://seerat-holidays.pages.dev** live 19 Dec 2026 (build `node scripts/build.mjs`, output `dist`; GITHUB_REPO, GITHUB_BRANCH=master, NODE_VERSION set). The old Wix site is still live at www.seeratholidays.com.
+- Secrets saved and webhook verified 19 Dec 2026 (401 without the secret; 32 of 32 live checks). The GitHub token itself is proven only by the first real publish.
+- Next: AEOGEOEngine connection → Seerat approves the test link → domain move.
+- Watch: Cloudflare shows "disconnected from your Git account" although builds work. Confirm the next push deploys by itself.
+- The first deployment (8aa4618d, made without build settings) was deleted 19 Dec 2026.
 - Preview: launch config `seerat` (port 5178); run `node scripts/build.mjs` first.
 
 ## How this site differs from fitance
